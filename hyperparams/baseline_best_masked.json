@@ -1,0 +1,11 @@
+{
+  "hidden_size": 16,
+  "num_layers": 4,
+  "dropout_p": 0.12099094876073278,
+  "lr": 0.002771068001453444,
+  "weight_decay": 7.544692593278754e-06,
+  "batch_size": 32,
+  "scheduler": "onecycle",
+  "pct_start": 0.2260402569560407,
+  "model": "baseline"
+}

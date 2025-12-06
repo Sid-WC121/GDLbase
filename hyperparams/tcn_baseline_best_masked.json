@@ -1,0 +1,13 @@
+{
+  "hidden_size": 16,
+  "num_layers": 5,
+  "dropout_p": 0.23340187876618781,
+  "lr": 0.0011294324422971148,
+  "weight_decay": 1.2469279515956282e-06,
+  "batch_size": 32,
+  "scheduler": "steplr",
+  "step_size": 26,
+  "gamma": 0.7938488824177338,
+  "kernel_size": 4,
+  "model": "tcn_baseline"
+}

@@ -1,0 +1,12 @@
+{
+  "hidden_size": 16,
+  "num_layers": 5,
+  "dropout_p": 0.1269179241863026,
+  "lr": 0.0076816858735002,
+  "weight_decay": 2.3530116430579393e-06,
+  "batch_size": 32,
+  "scheduler": "cosine",
+  "T_max": 67,
+  "kernel_size": 5,
+  "model": "tcn_baseline"
+}

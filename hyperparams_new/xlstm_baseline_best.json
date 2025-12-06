@@ -1,0 +1,12 @@
+{
+  "hidden_size": 16,
+  "num_layers": 4,
+  "dropout_p": 0.11708354101178542,
+  "lr": 0.007880921667540862,
+  "weight_decay": 4.4331829713178935e-06,
+  "batch_size": 32,
+  "scheduler": "cosine",
+  "T_max": 59,
+  "kernel_size": 4,
+  "model": "xlstm_baseline"
+}

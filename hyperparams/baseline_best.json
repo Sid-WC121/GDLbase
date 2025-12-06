@@ -1,0 +1,11 @@
+{
+  "hidden_size": 16,
+  "num_layers": 5,
+  "dropout_p": 0.24375062421086463,
+  "lr": 0.006769262640965741,
+  "weight_decay": 8.452538378713782e-06,
+  "batch_size": 32,
+  "scheduler": "exponential",
+  "exp_gamma": 0.842532540403396,
+  "model": "baseline"
+}

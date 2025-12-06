@@ -1,0 +1,13 @@
+{
+  "hidden_size": 16,
+  "num_layers": 5,
+  "dropout_p": 0.10503655586912619,
+  "lr": 0.004009886942078321,
+  "weight_decay": 4.8561120940698735e-06,
+  "batch_size": 32,
+  "scheduler": "steplr",
+  "step_size": 45,
+  "gamma": 0.26817864910945477,
+  "kernel_size": 5,
+  "model": "xlstm_baseline"
+}
